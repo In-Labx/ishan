@@ -1,2 +1,3 @@
 ishan is a boy
 and ishan is a good boy.
+ishan likes a girl.
